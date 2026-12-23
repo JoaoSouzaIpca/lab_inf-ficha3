@@ -1,4 +1,4 @@
-Guia de comandos - Lab_Inf LESI (versao do ramo main)
+Guia de comandos – Lab_Inf LESI
 
 Elementos do grupo:
 - Joao Pedro Silveira de Souza
