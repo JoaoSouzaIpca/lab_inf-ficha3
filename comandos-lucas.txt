@@ -1,0 +1,5 @@
+Comandos Git - Lucas Mendes Brochado
+
+git status - Mostra o estado atual do repositorio.
+git add - Adiciona ficheiros a area de preparacao.
+git commit - Regista as alteracoes no historico do repositorio.
