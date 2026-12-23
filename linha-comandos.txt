@@ -1,0 +1,5 @@
+Guia de Comandos - Atividade 1
+
+pwd - Mostra a pasta atual.
+ls - Lista os ficheiros e pastas.
+cd - Permite mudar de pasta.
