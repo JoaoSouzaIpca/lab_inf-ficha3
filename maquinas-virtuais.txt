@@ -1,0 +1,5 @@
+Comandos da Atividade de Aula 2 - Maquinas Virtuais
+
+lsb_release -a - Mostra a versao do Ubuntu.
+uname -r - Mostra a versao do kernel Linux.
+lsblk -f - Mostra os discos, particoes e sistemas de ficheiros.
