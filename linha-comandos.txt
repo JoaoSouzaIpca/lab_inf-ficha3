@@ -1,5 +1,5 @@
 Guia de Comandos - Atividade 1
 
 pwd - Mostra a pasta atual.
-ls - Lista os ficheiros e pastas.
+ls - Lista os ficheiros e diretorios existentes na pasta atual.
 cd - Permite mudar de pasta.
